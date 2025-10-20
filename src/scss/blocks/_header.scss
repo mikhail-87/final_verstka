@@ -1,0 +1,147 @@
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.header {
+  background: $color-bg-white;
+  border-bottom: 1px solid $color-border;
+
+  @media (min-width: $desktop) {
+    display: none;
+  }
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 16px;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  &__menu-btn {
+    width: 40px;
+    height: 40px;
+    background: url('../img/services/icons/ic/ic/burger.svg') center no-repeat;
+    background-size: 40px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+
+    @media (min-width: $tablet) {
+      &::after {
+        content: '';
+        position: absolute;
+        right: -24px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 2px;
+        height: 32px;
+        background-color: #eaeaea;
+      }
+    }
+
+    // На десктопе скрываем
+    @media (min-width: $desktop) {
+      display: none;
+    }
+  }
+
+  &__logo {
+    width: 97px;
+    height: 51px;
+    margin-left: 12px;
+
+    @media (min-width: $tablet) {
+      margin-left: 42px;
+    }
+  }
+  &__actions {
+    display: flex;
+    gap: 16px;
+    margin-left: auto;
+    position: relative;
+
+    // Разделитель слева от всех кнопок
+    &::before {
+      content: '';
+      position: absolute;
+      left: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 2px;
+      height: 32px;
+      background-color: #eaeaea;
+    }
+  }
+  &__btn {
+    width: 40px;
+    height: 40px;
+    background-color: #ff3e79;
+    background-size: 40px;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    position: relative;
+
+    &:hover {
+      opacity: 0.8;
+    }
+    &--phone {
+      background-image: url('../img/services/icons/ic/ic/call.svg');
+
+      @media (max-width: 767px) {
+        display: none;
+      }
+    }
+
+    &--chat {
+      background-image: url('../img/services/icons/ic/ic/chat.svg');
+
+      @media (max-width: 767px) {
+        display: none;
+      }
+    }
+
+    &--profile {
+      background-image: url('../img/services/icons/ic/ic/profile.svg');
+      @media (max-width: 767px) {
+        display: none;
+      }
+    }
+
+    &--repair {
+      background-image: url('../img/services/icons/ic/repair.svg');
+
+      @media (min-width: $tablet) {
+        margin-left: 16px;
+
+        &::before {
+          content: '';
+          position: absolute;
+          left: -16px;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 2px;
+          height: 32px;
+          background-color: #eaeaea;
+        }
+      }
+    }
+
+    &--status {
+      background-image: url('../img/services/icons/ic/ic/checkstatus.svg');
+    }
+  }
+}

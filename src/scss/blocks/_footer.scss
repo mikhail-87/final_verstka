@@ -1,0 +1,91 @@
+.footer {
+  padding: 16px;
+
+  @media (min-width: $tablet) {
+    padding: 24px 32px;
+  }
+
+  &__container {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @media (min-width: $tablet) {
+      flex-direction: row;
+      justify-content: space-between; // ← ВЕРНИТЕ ЭТО
+      align-items: flex-start;
+      gap: 32px;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    @media (min-width: $tablet) {
+      max-width: 218px;
+    }
+  }
+
+  &__copyright,
+  &__author {
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: #7e7e82;
+    opacity: 0.72;
+    margin: 0;
+  }
+
+  &__links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    @media (min-width: $tablet) {
+      justify-content: center;
+      align-items: center;
+      max-width: 214px;
+    }
+  }
+
+  &__link {
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: #7e7e82;
+    opacity: 0.72;
+    text-decoration: none;
+    text-align: center;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.5;
+    }
+  }
+
+  &__note {
+    @media (min-width: $tablet) {
+      max-width: 421px;
+      text-align: right;
+    }
+  }
+
+  &__text {
+    font-family: $font-main;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: #7e7e82;
+    opacity: 0.72;
+    margin: 0;
+  }
+}

@@ -1,0 +1,26 @@
+//цвета
+$color-text-primary: #1b1c21;
+$color-text-secondary: #7e7e82;
+$color-pink: #ff3e79;
+$color-cyan: #41f6d7;
+$color-bg-white: #ffffff;
+$color-bg-grey: #f8f8f8;
+$color-border: #eaeaea;
+$color-accent: $color-cyan;
+$color-hover: $color-text-secondary;
+// Шрифты
+$font-main: 'TT Lakes', sans-serif;
+$font-size-base: 16px;
+$font-size-small: 14px;
+$font-size-large: 24px;
+
+// Брейкпоинты (контрольные точки для адаптива)
+$mobile: 320px;
+$tablet: 768px;
+$desktop: 1120px;
+$desktop-max: 1920px;
+
+// Отступы (частоиспользуемые)
+$gap-small: 16px;
+$gap-medium: 24px;
+$gap-large: 32px;

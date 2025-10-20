@@ -1,0 +1,280 @@
+.prices {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+
+  @media (min-width: $tablet) {
+    padding: 16px 24px;
+  }
+
+  @media (min-width: $desktop) {
+    padding: 16px 32px;
+  }
+
+  &__title {
+    height: 56px;
+    font-family: $font-main;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    color: $color-text-secondary;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    width: 100%;
+    margin: 0 0 16px 0;
+    background: linear-gradient(90deg, #f8f8f8 0%, #ffffff 100%);
+    border-top: 1px solid #d9fff5;
+  }
+
+  &__table {
+    width: 100%;
+    background: $color-bg-white;
+    border-radius: 6px;
+    overflow: hidden;
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  &__header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 150px;
+    gap: 16px;
+    padding: 16px;
+    background: $color-bg-grey;
+    font-size: 14px;
+    color: $color-text-secondary;
+  }
+
+  &__column {
+    font-size: 14px;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 150px;
+    gap: 16px;
+    padding: 16px;
+    border-top: 1px solid $color-border;
+    align-items: center;
+  }
+
+  &__service {
+    font-size: 14px;
+    line-height: 1.4;
+    color: $color-text-primary;
+  }
+
+  &__price {
+    font-size: 14px;
+    color: $color-text-primary;
+  }
+
+  &__time {
+    font-size: 14px;
+    color: $color-text-secondary;
+  }
+
+  &__btn {
+    background: $color-pink;
+    color: $color-bg-white;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    justify-self: end;
+    min-width: 120px;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    &::after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-top: 2px solid white;
+      border-right: 2px solid white;
+      transform: rotate(45deg);
+    }
+  }
+
+  &__footer {
+    margin-top: 16px;
+  }
+
+  &__note {
+    margin: 16px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: $color-text-primary;
+
+    @media (min-width: $tablet) {
+      max-width: 421px;
+    }
+  }
+
+  &__offer-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: $color-text-primary;
+    text-decoration: none;
+    transition: opacity 0.3s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    &::after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-top: 2px solid $color-pink;
+      border-right: 2px solid $color-pink;
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+  }
+
+  // Swiper для мобильной версии
+  &__swiper {
+    display: block;
+    position: relative;
+
+    @media (min-width: $tablet) {
+      display: none;
+    }
+
+    .swiper-slide {
+      width: auto;
+    }
+
+    // Градиент справа
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 80px;
+      height: 100%;
+      background: linear-gradient(
+        to right,
+        rgba(245, 245, 245, 0),
+        rgba(245, 245, 245, 1)
+      );
+      pointer-events: none;
+      z-index: 10;
+    }
+  }
+}
+
+// Карточка цены для мобильного свайпера
+.price-card {
+  width: 260px;
+  background: $color-bg-white;
+  border-radius: 6px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+
+  &__service {
+    font-size: 14px;
+    line-height: 16px;
+    color: $color-text-secondary;
+    margin-bottom: 4px;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: $color-text-primary;
+    margin-bottom: 12px;
+  }
+
+  &__label {
+    font-size: 14px;
+    line-height: 16px;
+    color: $color-text-secondary;
+    margin-bottom: 4px;
+  }
+
+  &__price {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    color: $color-text-primary;
+    margin-bottom: 12px;
+  }
+
+  &__time {
+    font-size: 14px;
+    line-height: 16px;
+    color: $color-text-primary;
+    margin-bottom: 0;
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 16px;
+  }
+
+  &__time-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  &__btn {
+    background: $color-pink;
+    color: $color-bg-white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: -0.2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    &::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-top: 2px solid white;
+      border-right: 2px solid white;
+      transform: rotate(45deg);
+      margin-left: 4px;
+    }
+  }
+}

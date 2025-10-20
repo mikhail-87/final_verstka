@@ -1,0 +1,32 @@
+.repair-card {
+  background: $color-bg-white;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  padding: 16px;
+  position: relative;
+  width: 240px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (min-width: $tablet) {
+    width: 100%;
+  }
+
+  &__text {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+    color: $color-text-primary;
+  }
+
+  &__arrow {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    width: 40px;
+    height: 40px;
+  }
+}
